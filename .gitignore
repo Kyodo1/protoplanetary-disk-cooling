@@ -1,0 +1,15 @@
+# Datos astronómicos (pesados)
+*.fits
+*.fits.fz
+*.fz
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
