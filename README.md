@@ -1,7 +1,7 @@
 # Tiempos de enfriamiento en discos protoplanetarios con gap
 ### Condiciones para el dominio de la acomodación térmica colisional
 
-Tesis de Licenciatura en Astronomía — Departamento de Astronomía, Universidad de Concepción (2026).
+Tesis de Grado en Astronomía — Departamento de Astronomía, Universidad de Concepción (2026).
 **Autor:** Sebastián Segura Alarcón · **Profesor guía:** Leonardo Krapp
 
 📄 [Documento de tesis (PDF)](tesis_segura_2026.pdf)
