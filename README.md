@@ -4,9 +4,9 @@
 Tesis de Licenciatura en Astronomía — Departamento de Astronomía, Universidad de Concepción (2026).
 **Autor:** Sebastián Segura Alarcón · **Profesor guía:** Leonardo Krapp
 
-📄 [Documento de tesis (PDF)](docs/tesis_segura_2026.pdf)
+📄 [Documento de tesis (PDF)](tesis_segura_2026.pdf)
 
-![Región donde t_coll domina el enfriamiento](figures/grilla_final_Mp_Sigmap.png)
+![Región donde t_coll domina el enfriamiento](grilla_final_Mp_Sigmap.png)
 
 ## Pregunta
 
@@ -28,7 +28,7 @@ En un disco protoplanetario donde un planeta abre un gap, ¿bajo qué condicione
 
 | Modelo base vs. Bae+2021 | Júpiter a 50 AU: mecanismo dominante |
 |---|---|
-| ![](figures/modelo_base_sin_planeta.png) | ![](figures/jupiter_50au_trelax_mecanismo.png) |
+| ![](modelo_base_sin_planeta.png) | ![](jupiter_50au_trelax_mecanismo.png) |
 
 ## Validación
 
@@ -41,22 +41,22 @@ En un disco protoplanetario donde un planeta abre un gap, ¿bajo qué condicione
 | V-1 a V-5 | Comparación cualitativa con la Fig. 2 de Bae+2021 |
 | G-1 a G-4 | Modelo de gap: límites asintóticos y escalamiento con K en siete décadas |
 
-Además, el código reproduce la Fig. 2 de Duffell (2015) ([figura](figures/duffell2015_fig2_reproduccion.png)).
+Además, el código reproduce la Fig. 2 de Duffell (2015) ([figura](duffell2015_fig2_reproduccion.png)).
 
 ## Estructura
 
 ```
-notebooks/tesis_enfriamiento_gap.ipynb   modelo, tests, barridos y resultados
-figures/                                 figuras generadas por el notebook
-docs/tesis_segura_2026.pdf               documento de tesis
-requirements.txt                         numpy, scipy, matplotlib, jupyter
+tesis_enfriamiento_gap.ipynb   modelo, tests, barridos y resultados
+tesis_segura_2026.pdf          documento de tesis
+*.png                          figuras generadas por el notebook
+requirements.txt               numpy, scipy, matplotlib, jupyter
 ```
 
 ## Cómo correrlo
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/tesis_enfriamiento_gap.ipynb
+jupyter notebook tesis_enfriamiento_gap.ipynb
 ```
 
 ## Referencias principales
